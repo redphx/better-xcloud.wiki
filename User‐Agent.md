@@ -6,7 +6,7 @@ If your browser doesn't support the this setting, try changing User-Agent to:
 ```
 Mozilla/5.0 (SMART-TV; LINUX; Tizen 7.0) AppleWebKit/537.36 (KHTML, like Gecko) 94.0.4606.31/7.0 TV Safari/537.36
 ```
-This will change your device to a Samsung TV running Tizen OS. It will improve the stream quality.  
+This will change your device to a Samsung TV running Tizen OS. It *might* improve the stream quality.  
 
 ## Other options
 
