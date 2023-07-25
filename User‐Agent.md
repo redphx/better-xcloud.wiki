@@ -1,6 +1,8 @@
+## Workaround for "Force high-quality codec" setting
+
 You're no longer needed to change User-Agent since you can just use the "Force high-quality codec" setting.  
 
-If your browser doesn't support the "Force high-quality codec" setting, try changing User-Agent to:  
+If your browser doesn't support the this setting, try changing User-Agent to:  
 ```
 Mozilla/5.0 (SMART-TV; LINUX; Tizen 7.0) AppleWebKit/537.36 (KHTML, like Gecko) 94.0.4606.31/7.0 TV Safari/537.36
 ```
