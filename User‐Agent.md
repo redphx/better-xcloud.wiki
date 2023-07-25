@@ -5,7 +5,7 @@ If your browser doesn't support the "Force high-quality codec" setting, try chan
 Mozilla/5.0 (SMART-TV; LINUX; Tizen 7.0) AppleWebKit/537.36 (KHTML, like Gecko) 94.0.4606.31/7.0 TV Safari/537.36
 ```
 This will change your device to a Samsung TV running Tizen OS. It will improve the stream quality.  
----
+
 Change User-Agent to:
 ```
 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Safari/537.36 Edg/114.0.1823.67
