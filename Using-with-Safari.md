@@ -8,3 +8,7 @@ To work around this problem, I've implemented a feature that **Better xCloud** w
 <img width="600" alt="image" src="https://github.com/redphx/better-xcloud/assets/96280/9b2d6d33-fcd8-4755-91e3-3b282067e98e">
 
 That's why, on macOS, I recommend using Chrome/Edge browser + Tampermonkey extension for the best experience + stream quality (you won't be able to use the high-quality codec in Safari).
+
+## How to install on Safari  
+1. Install the [Userscripts extension](https://apps.apple.com/us/app/userscripts/id1463298887).  
+2. Install **Better xCloud** with Userscripts extension: https://github.com/redphx/better-xcloud/releases (click on the `better-xcloud.user.js` file)
