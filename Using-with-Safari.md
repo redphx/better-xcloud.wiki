@@ -11,4 +11,12 @@ That's why, on macOS, I recommend using Chrome/Edge browser + Tampermonkey exten
 
 ## How to install on Safari  
 1. Install the [Userscripts extension](https://apps.apple.com/us/app/userscripts/id1463298887).  
-2. Install **Better xCloud** with Userscripts extension: https://github.com/redphx/better-xcloud/releases (click on the `better-xcloud.user.js` file)
+2. Install **Better xCloud** with Userscripts extension: https://github.com/redphx/better-xcloud/releases (click on the `better-xcloud.user.js` file)  
+
+## Safari's limitations
+- Extension only works in the browser. It's not available in PWA mode (the shortcut you created using "Add to Home Screen" prompt).  
+- Fullscreen mode is not available in the browser. You can only minimize the address bar.  
+- It doesn't support Mainline codec profile, which provides a higher quality stream than the default one (Baseline profile).  
+- The "Clarity" feature (increase sharpness) doesn't work in Safari.  
+
+That's why if you want to have the best xCloud experience, play it on Android phone/tablet.
