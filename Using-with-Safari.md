@@ -14,7 +14,7 @@ That's why, on macOS, I recommend using Chrome/Edge browser + Tampermonkey exten
 2. Install **Better xCloud** with Userscripts extension: https://github.com/redphx/better-xcloud/releases (click on the `better-xcloud.user.js` file)  
 
 ## Other limitations
-- Extension only works in the browser. It's not available in PWA mode (the shortcut you created using "Add to Home Screen" prompt).  
+- Extension only works in the browser. It's not available in PWA mode (the shortcut you created using "Add to Home Screen" prompt). Installing **Better xCloud** successfully will disable this prompt, allowing you to use it in the browser.    
 - Fullscreen mode is not available in the browser. You can only minimize the address bar.  
 - It doesn't support Mainline codec profile, which provides a higher quality stream than the default one (Baseline profile).  
 - The "Clarity" feature (increase sharpness) doesn't work in Safari.  
