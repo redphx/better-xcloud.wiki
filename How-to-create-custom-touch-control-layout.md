@@ -12,10 +12,11 @@
     <img width="352" alt="image" src="https://github.com/redphx/better-xcloud/assets/96280/38e27f71-9148-4eb4-873c-81d3b1184a3e">  
 
     <img width="285" alt="image" src="https://github.com/redphx/better-xcloud/assets/96280/0ee0fcf6-58a6-4828-b3d6-2f9838035f27">
-4. Make sure `Touch controller > Availability` settings is set to `All games`. Reload the page if needed.  
+4. Reload the page. This step is necessary, don't skip it.
+5. Make sure `Touch controller > Availability` settings is set to `All games`. Reload the page if needed.  
 
     <img width="455" alt="image" src="https://github.com/redphx/better-xcloud/assets/96280/1ba3118d-9680-4adc-9e66-3aa5b27e89e0">
-5. Done.
+6. Done.
 
 
 ## Getting started
