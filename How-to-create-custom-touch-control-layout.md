@@ -15,6 +15,8 @@
 4. Make sure Better xCloud's `Touch controller > Availability` is set to `All games`. Reload the page if needed.  
 
     <img width="455" alt="image" src="https://github.com/redphx/better-xcloud/assets/96280/1ba3118d-9680-4adc-9e66-3aa5b27e89e0">
+5. Done.
+
 
 ## Getting started
 ...
