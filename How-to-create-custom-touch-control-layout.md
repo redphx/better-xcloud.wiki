@@ -1,3 +1,6 @@
+> [!NOTE]
+> Please use [this topic](https://github.com/redphx/better-xcloud/discussions/285) for questions & feedback
+
 ## Requirements
 - Have Chrome/Edge or any Chromium browsers installed.
 - Have an Android device with Kiwi Browser installed if you want to test on real device.
