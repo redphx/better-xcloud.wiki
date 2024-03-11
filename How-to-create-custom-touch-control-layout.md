@@ -176,7 +176,7 @@ BX_EXPOSED.test_touch_control(
   "layouts": {
     "LAYOUT_ID": {
       "name": "Layout Name",
-      "content": {...}
+      "content": <LAYOUT_JSON>
     }
   }
 }
